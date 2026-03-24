@@ -224,6 +224,27 @@ document.addEventListener("DOMContentLoaded", function () {
 
   applyTranslations(currentLanguage);
 
+  var sectionMotionEls = document.querySelectorAll(".section-motion");
+  if (sectionMotionEls.length && "IntersectionObserver" in window) {
+    var motionObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("section-motion--visible");
+          motionObserver.unobserve(entry.target);
+        });
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
+    );
+    sectionMotionEls.forEach(function (el) {
+      motionObserver.observe(el);
+    });
+  } else {
+    sectionMotionEls.forEach(function (el) {
+      el.classList.add("section-motion--visible");
+    });
+  }
+
   // Experience tabs
   var tabs = document.querySelectorAll(".experience-tab");
   var contents = document.querySelectorAll(".experience-content");

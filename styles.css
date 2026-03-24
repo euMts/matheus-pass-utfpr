@@ -73,6 +73,26 @@ body {
   animation: hero-fade-in 2s ease forwards;
 }
 
+.section-motion {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.section-motion.section-motion--visible {
+  animation: hero-fade-in 1.4s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-motion {
+    opacity: 1;
+    transform: none;
+  }
+
+  .section-motion.section-motion--visible {
+    animation: none;
+  }
+}
+
 @keyframes hero-fade-in {
   0% {
     opacity: 0;
