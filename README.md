@@ -21,6 +21,13 @@ Site pessoal moderno e responsivo desenvolvido com HTML e TailwindCSS. O site ap
   - Tradução de todo o conteúdo do site
   - Persistência da preferência de idioma no localStorage
   - Atualização dinâmica de título e meta tags SEO
+- **llms.txt**: Arquivo na raiz do repositório com resumo do perfil e orientações para modelos de linguagem e ferramentas que indexam o site (ver seção abaixo)
+
+## llms.txt
+
+O projeto inclui o arquivo [`llms.txt`](./llms.txt) na raiz, no espírito do padrão [llms.txt](https://llmstxt.org/) para sites: texto em Markdown com visão geral do portfólio, links relevantes, experiência, formação e **orientações para LLMs** (priorizar a página inicial, usar GitHub/LinkedIn como extensão da presença pública, não inventar dados).
+
+Útil para assistentes, crawlers e documentação automática que precisam de contexto fiel sobre o site e o autor.
 
 ## Stack de Tecnologias
 
@@ -49,6 +56,7 @@ matheus-pass-utfpr/
 ├── CNAME                   # Domínio customizado
 ├── index.html              # Página principal
 ├── main.js                 # JavaScript (traduções, interações, horário)
+├── llms.txt                # Resumo e orientações para LLMs / ferramentas
 ├── robots.txt              # Configuração de crawlers
 ├── sitemap.xml             # Mapa do site
 ├── styles.css              # Estilos customizados
