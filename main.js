@@ -11,10 +11,15 @@ document.addEventListener("DOMContentLoaded", function () {
       bio: "Penso no produto como um todo, desenvolvendo soluções escaláveis que acompanham as demandas do mercado dentro e fora do código.",
       contact: "Entrar em contato",
       experienceTitle: "Experiência profissional:",
+      maxiconRole: "Desenvolvedor de Software",
+      maxiconDate: "Jun 2026 - Até o momento",
+      maxiconDesc1: "Atuo na modernização do ERP Maxys, migrando telas para Angular e TypeScript, com foco em responsividade, componentização, usabilidade e manutenção do código.",
+      maxiconDesc2: "Desenvolvo e ajusto regras de negócio em PL/SQL, incluindo packages, procedures, functions e consultas no Oracle Database, garantindo a integração e a consistência dos processos do sistema.",
+      maxiconDesc3: "Também realizo correções, melhorias e otimizações em diferentes módulos do ERP, contribuindo para a evolução de soluções de gestão voltadas ao agronegócio, à agroindústria e à logística.",
       verzelRole: "Desenvolvedor Full Stack",
-      verzelDate: "Abr 2025 - Até o momento",
-      verzelDesc1: "Atuo na manutenção e no desenvolvimento fullstack de uma plataforma voltada à automação de atendimentos e gestão de tickets, permitindo que empresas escalem suas interações com usuários e clientes de forma inteligente e eficiente.",
-      verzelDesc2: "Desenvolvo e mantenho APIs robustas em Java com Quarkus, integradas ao API Gateway da AWS, utilizando comunicação assíncrona com filas SQS e funções Lambda para garantir uma arquitetura escalável e de alta performance.",
+      verzelDate: "Abr 2025 - Abr 2026",
+      verzelDesc1: "Atuei na manutenção e no desenvolvimento fullstack de uma plataforma voltada à automação de atendimentos e gestão de tickets, permitindo que empresas escalem suas interações com usuários e clientes de forma inteligente e eficiente.",
+      verzelDesc2: "Desenvolvi e mantive APIs robustas em Java com Quarkus, integradas ao API Gateway da AWS, utilizando comunicação assíncrona com filas SQS e funções Lambda para garantir uma arquitetura escalável e de alta performance.",
       cymsRole: "Desenvolvedor de Software",
       cymsDate: "Abr 2024 - Set 2024",
       cymsDesc1: "Desenvolvi e implementei um sistema para a área da saúde, incluindo geolocalização baseada no dispositivo do usuário, um sistema de conquistas gamificado e formulários para cadastro e coleta de informações.",
@@ -51,21 +56,26 @@ document.addEventListener("DOMContentLoaded", function () {
       bio: "I think about the product as a whole, developing scalable solutions that keep up with market demands both inside and outside the code.",
       contact: "Get in touch",
       experienceTitle: "Professional experience:",
+      maxiconRole: "Software Developer",
+      maxiconDate: "Jun 2026 - Present",
+      maxiconDesc1: "I work on modernizing the Maxys ERP, migrating screens to Angular and TypeScript, with a focus on responsiveness, componentization, usability, and code maintainability.",
+      maxiconDesc2: "I develop and adjust business rules in PL/SQL, including packages, procedures, functions, and queries in Oracle Database, ensuring integration and consistency of system processes.",
+      maxiconDesc3: "I also perform fixes, improvements, and optimizations across different ERP modules, contributing to the evolution of management solutions focused on agribusiness, agro-industry, and logistics.",
       verzelRole: "Full Stack Developer",
-      verzelDate: "APR 2025 - Present",
-      verzelDesc1: "I work on the maintenance and fullstack development of a platform focused on automating customer service and ticket management, enabling companies to scale their interactions with users and clients intelligently and efficiently.",
-      verzelDesc2: "I develop and maintain robust APIs in Java with Quarkus, integrated with AWS API Gateway, using asynchronous communication with SQS queues and Lambda functions to ensure a scalable and high-performance architecture.",
+      verzelDate: "Apr 2025 - Apr 2026",
+      verzelDesc1: "I worked on the maintenance and fullstack development of a platform focused on automating customer service and ticket management, enabling companies to scale their interactions with users and clients intelligently and efficiently.",
+      verzelDesc2: "I developed and maintained robust APIs in Java with Quarkus, integrated with AWS API Gateway, using asynchronous communication with SQS queues and Lambda functions to ensure a scalable and high-performance architecture.",
       cymsRole: "Software Developer",
-      cymsDate: "APR 2024 - SEP 2024",
+      cymsDate: "Apr 2024 - Sep 2024",
       cymsDesc1: "I developed and implemented a healthcare system, including device-based geolocation, a gamified achievements system, and forms for registration and data collection.",
       cymsDesc2: "I reduced payment gateway implementation time in our applications by developing a centralized API that standardized and optimized transaction endpoints. This solution improved system scalability and facilitated the integration of new payment methods, reducing the need for manual adjustments in each service.",
       marinhoRole: "Software Engineer",
-      marinhoDate: "OCT 2021 - SEP 2022",
+      marinhoDate: "Oct 2021 - Sep 2022",
       marinhoDesc1: "I developed a Python API for OCR that extracted information from PDF files and images with 95% accuracy, reducing manual processing time and automating the information serialization process.",
       marinhoDesc2: "I implemented CI/CD pipelines on Github and GitLab, enabling automated deployment to AWS via Docker, with code versioning and automated test execution to ensure application stability.",
       marinhoDesc3: "I dockerized Python applications, facilitating implementation, scalability, and server maintenance through Docker and Docker Compose.",
       lineRole: "Technical Support",
-      lineDate: "APR 2021 - AUG 2021",
+      lineDate: "Apr 2021 - Aug 2021",
       lineDesc1: "I provided in-person and remote customer support, solving technical problems and ensuring a smooth experience for users.",
       lineDesc2: "I performed maintenance and system diagnostics on computers, efficiently fixing hardware and software failures.",
       lineDesc3: "I developed and implemented automation scripts in Python, optimizing repetitive tasks and improving the team's operational efficiency.",
@@ -202,8 +212,8 @@ document.addEventListener("DOMContentLoaded", function () {
   langOptions.forEach(function (option) {
     option.addEventListener("click", function () {
       var lang = this.getAttribute("data-lang");
-      var flag = this.getAttribute("data-flag");
-      currentFlag.textContent = flag;
+      var flagIcon = this.querySelector(".flag-icon");
+      currentFlag.innerHTML = flagIcon.innerHTML;
       currentLang.textContent = lang;
       localStorage.setItem("preferred-language", lang);
       currentLanguage = lang;
@@ -216,7 +226,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (savedLang) {
     var savedOption = document.querySelector('.language-option[data-lang="' + savedLang + '"]');
     if (savedOption) {
-      currentFlag.textContent = savedOption.getAttribute("data-flag");
+      currentFlag.innerHTML = savedOption.querySelector(".flag-icon").innerHTML;
       currentLang.textContent = savedLang;
       currentLanguage = savedLang;
     }
