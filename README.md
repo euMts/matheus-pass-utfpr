@@ -14,13 +14,14 @@ Site pessoal moderno e responsivo desenvolvido com HTML e TailwindCSS. O site ap
 - **Links sociais**: Acesso rápido para Instagram, YouTube, LinkedIn e GitHub
 - **Carrossel de tecnologias**: Exibição animada das tecnologias que trabalho com scroll infinito
 - **Seção de experiência**: Histórico profissional interativo com tabs para cada empresa
+- **Seção open source**: Destaque para os projetos Vizao e AI Usage Visualizer
 - **Design responsivo**: Interface adaptável para diferentes tamanhos de tela
 - **Animações suaves**: Transições e efeitos visuais para melhor UX
-- **SEO otimizado**: Meta tags Open Graph e Twitter Cards configurados
+- **SEO otimizado**: Open Graph, Twitter Cards, dados estruturados (JSON-LD) e hreflang configurados
 - **Internacionalização (i18n)**: Suporte a Português (PT-BR) e Inglês (EN-US) com seletor de idioma
   - Tradução de todo o conteúdo do site
   - Persistência da preferência de idioma no localStorage
-  - Atualização dinâmica de título e meta tags SEO
+  - URL própria para cada idioma: `/` (português) e `/en/` (inglês)
 - **llms.txt**: Arquivo na raiz do repositório com resumo do perfil e orientações para modelos de linguagem e ferramentas que indexam o site (ver seção abaixo)
 
 ## llms.txt
@@ -53,6 +54,10 @@ matheus-pass-utfpr/
 │   └── youtube.svg
 ├── links/                  # Páginas adicionais
 │   └── index.html
+├── en/                     # Página em inglês (gerada, não editar)
+│   └── index.html
+├── scripts/
+│   └── build-en.js         # Gera en/index.html
 ├── CNAME                   # Domínio customizado
 ├── index.html              # Página principal
 ├── main.js                 # JavaScript (traduções, interações, horário)
@@ -65,7 +70,9 @@ matheus-pass-utfpr/
 
 ## Experiência Profissional
 
-- **Verzel** (Abr 2025 - Atual) - Desenvolvedor Full Stack
+- **R-Torn Inteligência Tributária** (Dez 2026 - Atual) - Analista de TI Pleno
+- **Maxicon Sistemas** (Jun 2026 - Nov 2026) - Desenvolvedor de Software
+- **Verzel** (Abr 2025 - Abr 2026) - Desenvolvedor Full Stack
 - **Cyms Apps** (Abr 2024 - Set 2024) - Desenvolvedor de Software
 - **Marinho Corp** (Out 2021 - Set 2022) - Engenheiro de Software
 - **Line Telecom** (Abr 2021 - Ago 2021) - Suporte Técnico
@@ -95,6 +102,14 @@ npx http-server
 ```
 
 3. Acesse `http://localhost:8000` no navegador
+
+### Versão em inglês
+
+`en/index.html` é gerado a partir de `index.html` e das traduções em `main.js`. Depois de alterar um desses arquivos, execute:
+
+```bash
+node scripts/build-en.js
+```
 
 ## Responsividade
 

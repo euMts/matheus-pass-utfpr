@@ -124,7 +124,20 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   };
 
-  var currentLanguage = localStorage.getItem("preferred-language") || "pt-BR";
+  // Cada idioma tem sua própria URL: "/" em português e "/en/" em inglês.
+  var pageLanguage = document.documentElement.lang === "en" ? "en-US" : "pt-BR";
+  var currentLanguage = pageLanguage;
+
+  function languageUrl(lang) {
+    var path = lang === "en-US" ? "en/" : "../";
+    if (location.protocol === "file:") path += "index.html";
+    return path;
+  }
+
+  if (pageLanguage === "pt-BR" && localStorage.getItem("preferred-language") === "en-US") {
+    location.replace(languageUrl("en-US"));
+    return;
+  }
 
   function calculateAge(fromDate, referenceDate) {
     var age = referenceDate.getFullYear() - fromDate.getFullYear();
@@ -240,24 +253,19 @@ document.addEventListener("DOMContentLoaded", function () {
   langOptions.forEach(function (option) {
     option.addEventListener("click", function () {
       var lang = this.getAttribute("data-lang");
-      var flagIcon = this.querySelector(".flag-icon");
-      currentFlag.innerHTML = flagIcon.innerHTML;
-      currentLang.textContent = lang;
       localStorage.setItem("preferred-language", lang);
-      currentLanguage = lang;
-      applyTranslations(lang);
-      toggleDropdown();
+      if (lang === pageLanguage) {
+        toggleDropdown();
+      } else {
+        location.href = languageUrl(lang);
+      }
     });
   });
 
-  var savedLang = localStorage.getItem("preferred-language");
-  if (savedLang) {
-    var savedOption = document.querySelector('.language-option[data-lang="' + savedLang + '"]');
-    if (savedOption) {
-      currentFlag.innerHTML = savedOption.querySelector(".flag-icon").innerHTML;
-      currentLang.textContent = savedLang;
-      currentLanguage = savedLang;
-    }
+  var currentOption = document.querySelector('.language-option[data-lang="' + currentLanguage + '"]');
+  if (currentOption) {
+    currentFlag.innerHTML = currentOption.querySelector(".flag-icon").innerHTML;
+    currentLang.textContent = currentLanguage;
   }
 
   applyTranslations(currentLanguage);

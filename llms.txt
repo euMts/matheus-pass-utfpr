@@ -9,6 +9,7 @@ Matheus Pass é engenheiro de software e se apresenta como um profissional que p
 ## Sobre
 
 - [Página inicial](https://www.matheuspass.dev/) - Visão geral do perfil, stack, experiência, projetos open source e formação acadêmica.
+- [Versão em inglês](https://www.matheuspass.dev/en/) - Mesmo conteúdo da página inicial, em inglês.
 - [LinkedIn](https://www.linkedin.com/in/matheusetp/) - Perfil profissional e contato.
 - [GitHub](https://github.com/eumts/) - Repositórios e projetos públicos.
 - [YouTube](https://www.youtube.com/@devmts) - Conteúdo público.
