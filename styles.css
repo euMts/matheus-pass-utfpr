@@ -188,10 +188,9 @@ body {
 
 
 .carrousel-container {
-  margin-top: 10px;
   overflow: hidden;
   width: 80%;
-  height: 8rem;
+  height: 4rem;
   display: flex;
   align-items: center;
   position: relative;
