@@ -1778,6 +1778,77 @@
         </div>
       </div>
 
+      <!-- Education Section -->
+      <div
+        class="section-motion flex items-start w-full justify-center flex-col gap-2 max-w-[1000px] px-6 gap-3"
+        id="education-section"
+      >
+        <h2 class="opacity-85" data-i18n="educationTitle">Education:</h2>
+        <div class="flex flex-col gap-6 w-full pt-4">
+          <!-- UTFPR -->
+          <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 p-6 rounded-lg border border-accent bg-background/50">
+            <div class="flex-shrink-0">
+              <div class="w-16 h-16 rounded-lg bg-[#006DE9]/10 flex items-center justify-center overflow-hidden p-2">
+                <img
+                  src="../img/universidade-tecnologica-federal-do-parana.png"
+                  alt="UTFPR Logo"
+                  class="w-10 h-10 object-contain rounded-md"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-white mb-1">
+                Universidade Tecnológica Federal do Paraná
+              </h3>
+              <p class="text-[#006DE9] font-medium mb-2" data-i18n="utfprDegree">Associate Degree in Internet Systems</p>
+              <p class="text-gray-400 text-sm mb-4" data-i18n="utfprDate">Aug 2025 - Aug 2028</p>
+              <ul class="text-sm leading-relaxed space-y-3">
+                <li class="flex items-start text-gray-300">
+                  <span class="text-[#006DE9] mr-3">▸</span>
+                  <span data-i18n="utfprDesc1">My second degree was in Internet Systems Technology, during which I expanded my knowledge in web development, backend, and teamwork. In this process, I also strengthened my experience with code versioning and project collaboration, always focusing on organization and efficiency.</span>
+                </li>
+                <li class="flex items-start text-gray-300">
+                  <span class="text-[#006DE9] mr-3">▸</span>
+                  <span data-i18n="utfprDesc2">Throughout this program, I maintained a priority on development best practices, performance, and building solutions collaboratively. This experience contributed to further consolidating my technical foundation and my ability to work in different software development contexts.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- FAG -->
+          <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 p-6 rounded-lg border border-accent bg-background/50">
+            <div class="flex-shrink-0">
+              <div class="w-16 h-16 rounded-lg bg-[#006DE9]/10 flex items-center justify-center overflow-hidden p-2">
+                <img
+                  src="../img/fundacao-assis-gurgacz.jpg"
+                  alt="FAG Logo"
+                  class="w-10 h-10 object-contain rounded-md"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold text-white mb-1">
+                Centro Universitário da Fundação Assis Gurgacz
+              </h3>
+              <p class="text-[#006DE9] font-medium mb-2" data-i18n="fagDegree">Bachelor's Degree in Software Engineering</p>
+              <p class="text-gray-400 text-sm mb-4" data-i18n="fagDate">Jan 2020 - Jan 2024</p>
+              <ul class="text-sm leading-relaxed space-y-3">
+                <li class="flex items-start text-gray-300">
+                  <span class="text-[#006DE9] mr-3">▸</span>
+                  <span data-i18n="fagDesc1">During my Software Engineering degree, I developed skills in full stack development, software architecture, and agile methodologies such as Scrum and Kanban. I participated in collaborative projects using Git and GitHub, as well as working on RESTful APIs and microservices with Node.js, Python, and SQL/NoSQL databases.</span>
+                </li>
+                <li class="flex items-start text-gray-300">
+                  <span class="text-[#006DE9] mr-3">▸</span>
+                  <span data-i18n="fagDesc2">I also deepened my knowledge in CI/CD, automated testing, system documentation, and performance optimization. This process allowed me to develop scalable applications with React, Next.js, and cloud service integrations, always focusing on practical solutions to real problems.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Open Source Section -->
       <div
         class="section-motion flex items-start w-full justify-center flex-col gap-2 max-w-[1000px] px-6 gap-3"
@@ -1834,11 +1905,11 @@
               <ul class="text-sm leading-relaxed space-y-3">
                 <li class="flex items-start text-gray-300">
                   <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="aiUsageDesc1">Touchscreen dashboard that brings Claude Code and OpenAI Codex usage together on a dedicated display, keeping the 5-hour and weekly limits visible.</span>
+                  <span data-i18n="aiUsageDesc1">The touchscreen shows how much of your 5-hour and weekly limits you’ve used for Claude Code and OpenAI Codex. The ESP32 updates the data from an HTTP API you configure.</span>
                 </li>
                 <li class="flex items-start text-gray-300">
                   <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="aiUsageDesc2">English and Portuguese interface built with LVGL, with a native macOS simulator for trying it without the board. Data comes from an HTTP API configured by the user.</span>
+                  <span data-i18n="aiUsageDesc2">The LVGL interface supports English and Portuguese. The native macOS simulator lets you explore three usage scenarios with sample data, without an ESP32 board.</span>
                 </li>
               </ul>
               <a
@@ -1851,77 +1922,6 @@
                 <span class="inter text-primary opacity-70 font-light" data-i18n="openSourceLink">View on GitHub</span>
                 <span class="sr-only">: AI Usage Visualizer</span>
               </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Education Section -->
-      <div
-        class="section-motion flex items-start w-full justify-center flex-col gap-2 max-w-[1000px] px-6 gap-3"
-        id="education-section"
-      >
-        <h2 class="opacity-85" data-i18n="educationTitle">Education:</h2>
-        <div class="flex flex-col gap-6 w-full pt-4">
-          <!-- UTFPR -->
-          <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 p-6 rounded-lg border border-accent bg-background/50">
-            <div class="flex-shrink-0">
-              <div class="w-16 h-16 rounded-lg bg-[#006DE9]/10 flex items-center justify-center overflow-hidden p-2">
-                <img 
-                  src="../img/universidade-tecnologica-federal-do-parana.png" 
-                  alt="UTFPR Logo" 
-                  class="w-10 h-10 object-contain rounded-md"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-            <div class="flex-1">
-              <h3 class="text-xl font-bold text-white mb-1">
-                Universidade Tecnológica Federal do Paraná
-              </h3>
-              <p class="text-[#006DE9] font-medium mb-2" data-i18n="utfprDegree">Associate Degree in Internet Systems</p>
-              <p class="text-gray-400 text-sm mb-4" data-i18n="utfprDate">Aug 2025 - Aug 2028</p>
-              <ul class="text-sm leading-relaxed space-y-3">
-                <li class="flex items-start text-gray-300">
-                  <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="utfprDesc1">My second degree was in Internet Systems Technology, during which I expanded my knowledge in web development, backend, and teamwork. In this process, I also strengthened my experience with code versioning and project collaboration, always focusing on organization and efficiency.</span>
-                </li>
-                <li class="flex items-start text-gray-300">
-                  <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="utfprDesc2">Throughout this program, I maintained a priority on development best practices, performance, and building solutions collaboratively. This experience contributed to further consolidating my technical foundation and my ability to work in different software development contexts.</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- FAG -->
-          <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 p-6 rounded-lg border border-accent bg-background/50">
-            <div class="flex-shrink-0">
-              <div class="w-16 h-16 rounded-lg bg-[#006DE9]/10 flex items-center justify-center overflow-hidden p-2">
-                <img 
-                  src="../img/fundacao-assis-gurgacz.jpg" 
-                  alt="FAG Logo" 
-                  class="w-10 h-10 object-contain rounded-md"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-            <div class="flex-1">
-              <h3 class="text-xl font-bold text-white mb-1">
-                Centro Universitário da Fundação Assis Gurgacz
-              </h3>
-              <p class="text-[#006DE9] font-medium mb-2" data-i18n="fagDegree">Bachelor's Degree in Software Engineering</p>
-              <p class="text-gray-400 text-sm mb-4" data-i18n="fagDate">Jan 2020 - Jan 2024</p>
-              <ul class="text-sm leading-relaxed space-y-3">
-                <li class="flex items-start text-gray-300">
-                  <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="fagDesc1">During my Software Engineering degree, I developed skills in full stack development, software architecture, and agile methodologies such as Scrum and Kanban. I participated in collaborative projects using Git and GitHub, as well as working on RESTful APIs and microservices with Node.js, Python, and SQL/NoSQL databases.</span>
-                </li>
-                <li class="flex items-start text-gray-300">
-                  <span class="text-[#006DE9] mr-3">▸</span>
-                  <span data-i18n="fagDesc2">I also deepened my knowledge in CI/CD, automated testing, system documentation, and performance optimization. This process allowed me to develop scalable applications with React, Next.js, and cloud service integrations, always focusing on practical solutions to real problems.</span>
-                </li>
-              </ul>
             </div>
           </div>
         </div>

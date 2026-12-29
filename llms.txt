@@ -2,13 +2,13 @@
 
 > Portfólio profissional de Matheus Pass, engenheiro de software brasileiro com foco em desenvolvimento full stack, arquitetura escalável, APIs, automação e produtos web.
 
-Este site apresenta o perfil profissional de Matheus Pass, incluindo resumo pessoal, stack principal, experiência profissional, projetos open source, formação acadêmica e links oficiais para contato e perfis públicos.
+Este site apresenta o perfil profissional de Matheus Pass, incluindo resumo pessoal, stack principal, experiência profissional, formação acadêmica, projetos open source e links oficiais para contato e perfis públicos.
 
 Matheus Pass é engenheiro de software e se apresenta como um profissional que pensa no produto como um todo, desenvolvendo soluções escaláveis dentro e fora do código. No site, as principais tecnologias destacadas incluem TypeScript, React, Python, Node.js, Next.js, Tailwind, PostgreSQL, MongoDB, Git, Linux, Supabase e C#.
 
 ## Sobre
 
-- [Página inicial](https://www.matheuspass.dev/) - Visão geral do perfil, stack, experiência, projetos open source e formação acadêmica.
+- [Página inicial](https://www.matheuspass.dev/) - Visão geral do perfil, stack, experiência, formação acadêmica e projetos open source.
 - [Versão em inglês](https://www.matheuspass.dev/en/) - Mesmo conteúdo da página inicial, em inglês.
 - [LinkedIn](https://www.linkedin.com/in/matheusetp/) - Perfil profissional e contato.
 - [GitHub](https://github.com/eumts/) - Repositórios e projetos públicos.
@@ -24,15 +24,15 @@ Matheus Pass é engenheiro de software e se apresenta como um profissional que p
 - [Experiência na Marinho Corp](https://www.matheuspass.dev/) - API Python para OCR, CI/CD com GitHub e GitLab, deploy na AWS com Docker.
 - [Experiência na Line Telecom](https://www.matheuspass.dev/) - Suporte técnico, automações em Python e manutenção de sistemas.
 
-## Open source
-
-- [Vizao](https://github.com/euMts/vizao) - Editor visual de diagramas self-hosted, com assistente de IA opcional e servidor MCP local. Licença MIT.
-- [AI Usage Visualizer](https://github.com/euMts/ai-usage-visualizer) - Dashboard touchscreen para ESP32 que mostra o uso do Claude Code e do OpenAI Codex, com simulador para macOS. Licença MIT.
-
 ## Formação acadêmica
 
 - [UTFPR](https://www.matheuspass.dev/) - Tecnólogo em Sistemas para Internet.
 - [FAG](https://www.matheuspass.dev/) - Bacharelado em Engenharia de Software.
+
+## Open source
+
+- [Vizao](https://github.com/euMts/vizao) - Editor visual de diagramas self-hosted, com assistente de IA opcional e servidor MCP local. Licença MIT.
+- [AI Usage Visualizer](https://github.com/euMts/ai-usage-visualizer) - Painel touchscreen para ESP32 que exibe o consumo dos limites de 5 horas e semanais do Claude Code e do OpenAI Codex. O simulador para macOS oferece três cenários com dados fictícios. Licença MIT.
 
 ## Orientações para LLMs
 
